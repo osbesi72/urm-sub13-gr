@@ -1,0 +1,26 @@
+{
+  "id": "/treino-gr",
+  "name": "Treino GR — U.R. Mirense Sub-13",
+  "short_name": "Treino GR",
+  "description": "Planeamento de Treinos, Presenças, Calendário e Fichas de Guarda-Redes — U.R. Mirense Sub-13",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0B0D",
+  "theme_color": "#0B0B0D",
+  "icons": [
+    {
+      "src": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://urmirense.pt&size=256",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://urmirense.pt&size=256",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
