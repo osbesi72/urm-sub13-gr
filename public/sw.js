@@ -1,5 +1,5 @@
 // Service Worker — Treino GR U.R. Mirense (PWA Offline + Auto-Atualização)
-const CACHE_NAME = 'urm-treino-gr-v2026-12-24-2';
+const CACHE_NAME = 'urm-treino-gr-v2026-12-24-3';
 const APP_SHELL = ['/', '/index.html', '/manifest.json'];
 
 self.addEventListener('install', (event) => {
